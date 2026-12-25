@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:1a1b26&height=200&section=header&text=OM%20HIRE&fontSize=52&fontColor=7aa2f7&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20Java%20%E2%80%A2%20DSA&descAlignY=55&descSize=18&descColor=bb9af7" width="100%"/>
+<img src="assets/header-typing.svg" width="100%" alt="Om Hire, Backend Developer"/>
 <br/>
  
 **B.Tech Computer Engineering Student**
@@ -162,8 +162,18 @@ $ neofetch --skills
  
 ```console
 $ cat cs_fundamentals.txt
-Data Structures & Algorithms    Object-Oriented Programming
-DBMS                            Problem-solving
+ 
+[01] DATA STRUCTURES & ALGORITHMS
+ 
+[02] OBJECT-ORIENTED PROGRAMMING
+ 
+[03] DATABASE MANAGEMENT SYSTEMS
+ 
+[04] COMPUTER ORGANIZATION & ARCHITECTURE
+ 
+[05] OPERATING SYSTEMS
+ 
+[OK] Fundamentals loaded.
 ```
  
 <p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
@@ -175,15 +185,25 @@ DBMS                            Problem-solving
 ```console
 $ cat experience.log
  
-[INDUSTRIAL TRAINING]  Sumago Infotech | 3 months
-  > Team of four
-  > Frontend and backend, primarily backend
-  > Coordinated team activities and implementation
-  > Worked on the Krishivishwa Agri-Tech Portal
+[INDUSTRIAL TRAINING]
+  organization : Sumago Infotech
+  duration     : 3 months
+  role         : Team Leader and Backend Developer (team of 4)
+  stack        : MongoDB, Express.js, React.js, Node.js
+  project      : Krishivishwa Biotech Agri-Tech Portal
  
-[COMMUNITY]
-  > ACES Volunteer
-  > Member, SVKM NMIMS ACM student community
+[RESPONSIBILITIES]
+  > Developed backend features and REST APIs
+  > Worked on user authentication
+  > Integrated the frontend with the backend
+  > Coordinated the team's work
+ 
+[AFTER TRAINING]
+  > Continued developing the portal
+ 
+[RECOGNITION]
+  + Star Performer
+  + Project Excellence Award
 ```
  
 <p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
@@ -196,25 +216,42 @@ $ cat experience.log
 $ cat achievements.log
 ```
  
-**Academic and awards**
+```console
+[ CERTIFICATIONS ]
+----------------------------------------
+ 
+[OK] NPTEL – The Joy of Computing Using Python
+     Grade  : Elite + Gold Medal
+     Score  : 96%
+ 
+[OK] Coursera – Data Analytics Foundations
+     Course : Turn Data into Insights
+     Platform: Coursera
+ 
+[OK] Certification records loaded.
+```
+ 
+**`academics/`**
  
 ```diff
 + [OK] Diploma in Computer Engineering: 93.47%, First Class with Distinction
-+ [OK] Star Performer, Industrial Training
-+ [OK] Project Excellence Award, Krishivishwa Agri-Tech Portal
 ```
  
-**Certifications**
+**`awards/`**
  
 ```diff
-+ [OK] NPTEL: The Joy of Computing Using Python
++ [OK] Star Performer: Industrial Training
++ [OK] Project Excellence Award: Krishivishwa Agri-Tech Portal
++ [OK] C-Quest 2025: First Prize
++ [OK] AWS Student Community Day Dhule 2026: Stage Prize
 ```
  
-**Community and events**
+**`community/`**
  
 ```diff
-+ [OK] C-Quest 2025: Organizing Team Leader and First Prize
-+ [OK] Stage Prize, AWS Student Community Day Dhule 2026
++ [OK] C-Quest 2025: Organizing Team Leader
++ [OK] ACES Volunteer
++ [OK] Member, SVKM NMIMS ACM Student Community
 ```
  
 <p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
@@ -260,12 +297,11 @@ $ git log --activity
  
 <div align="center">
  
-<img src="profile/stats.svg" height="180" alt="GitHub statistics"/>
-<img src="profile/top-langs.svg" height="180" alt="Most-used languages"/>
+<img src="profile/streak.svg" width="70%" alt="Total contributions, current streak and longest streak"/>
  
-<img src="profile/streak.svg" width="80%" alt="Contribution streak"/>
+<br/><br/>
  
-<img src="https://raw.githubusercontent.com/om112007/om112007/output/snake.svg" width="100%" alt="Snake eating the contribution graph"/>
+<img src="https://raw.githubusercontent.com/om112007/om112007/output/snake.svg" width="100%" alt="Snake moving through the contribution graph"/>
  
 </div>
  
