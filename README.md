@@ -1,63 +1,277 @@
 <div align="center">
-
+ 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:1a1b26&height=200&section=header&text=OM%20HIRE&fontSize=52&fontColor=7aa2f7&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20Java%20%E2%80%A2%20DSA&descAlignY=55&descSize=18&descColor=bb9af7" width="100%"/>
 <br/>
-
-<br/>
+ 
 **B.Tech Computer Engineering Student**
-
+ 
 Backend Developer &nbsp;•&nbsp; MERN Stack &nbsp;•&nbsp; Java &nbsp;•&nbsp; DSA
-
-
+ 
 <br/>
-
+ 
 [![Email](https://img.shields.io/badge/-omhire11092007%40gmail.com-1a1b26?style=flat-square&logo=gmail&logoColor=f7768e&labelColor=1a1b26)](mailto:omhire11092007@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-1a1b26?style=flat-square&logo=linkedin&logoColor=7aa2f7&labelColor=1a1b26)](https://www.linkedin.com/in/om-hire-658321373/)
 [![Location](https://img.shields.io/badge/-Dhule%2C%20Maharashtra%2C%20India-1a1b26?style=flat-square&logo=googlemaps&logoColor=9ece6a&labelColor=1a1b26)](#)
-
-</div>
-
+ 
 <br/>
-
+ 
+<img src="assets/hero-terminal.svg" width="100%" alt="Welcome, visitor. Om Hire developer profile."/>
+ 
+</div>
+ 
+<br/>
+ 
+## SYSTEM DIRECTORY
+ 
 <div align="center">
-
-
-
-<br/><br/>
-
-[<img src="assets/btn-whoami.svg" width="150"/>](#whoami)
-[<img src="assets/btn-education.svg" width="150"/>](#educationlog)
-[<img src="assets/btn-projects.svg" width="150"/>](#projectsexe)
-[<img src="assets/btn-techstack.svg" width="150"/>](#techstack)
-[<img src="assets/btn-experience.svg" width="150"/>](#experiencelog)
-[<img src="assets/btn-achievements.svg" width="150"/>](#achievementslog)
-[<img src="assets/btn-focus.svg" width="150"/>](#currentfocus)
-
-</div>
-
+ 
+[<img src="assets/btn-whoami.svg" width="170" alt="whoami"/>](#whoami)
+[<img src="assets/btn-education.svg" width="170" alt="education"/>](#educationlog)
+[<img src="assets/btn-projects.svg" width="170" alt="projects"/>](#projectsexe)
+[<img src="assets/btn-techstack.svg" width="170" alt="techstack"/>](#tech-stack)
 <br/>
-
+ 
+[<img src="assets/btn-experience.svg" width="170" alt="experience"/>](#experiencelog)
+[<img src="assets/btn-achievements.svg" width="170" alt="achievements"/>](#achievementslog)
+[<img src="assets/btn-focus.svg" width="170" alt="focus"/>](#current-focus)
+ 
+</div>
+ 
+<br/>
+ 
 ## WHOAMI
-
-`[ WHOAMI.LOG ]`
-
-```
-> user      : om2007
+ 
+```console
+$ whoami
+[ WHOAMI.LOG ]
+ 
+> username  : om112007
 > name      : Om Hire
 > role      : B.Tech Computer Engineering Student
 > location  : Dhule, Maharashtra, India
+> interest  : Backend Development
+> stack     : MERN
+> goal      : Software Engineer
 ```
-
-I am Om Hire, currently pursuing a B.Tech in Computer Engineering at SVKM's NMIMS, Dhule. Before this, I completed a Diploma in Computer Engineering with 93.47%, First Class with Distinction.
-
-My primary interest is backend development, alongside full-stack work with the MERN stack, Java, C++, and Data Structures & Algorithms. I've worked on real-world projects — the Krishivishwa Biotech Website and the Extension Activity Monitoring System for KVK Dhule — mainly as a backend developer, while also contributing to frontend integration.
-
-I'm working toward growing into a strong Software Engineer, with a current focus on strengthening my problem-solving and backend fundamentals.
-
-<div align="right">
-
-[↑ Back to Directory](#system-directory)
-
-</div>
-
+ 
+I'm pursuing a B.Tech in Computer Engineering at SVKM NMIMS Global University, Dhule. Before this, I completed a Diploma in Computer Engineering with 93.47%, First Class with Distinction.
+ 
+My main interest is backend development, alongside MERN stack work, Java, C++ and Data Structures & Algorithms. I've worked on the Krishivishwa Biotech Portal and the Extension Activity Monitoring System for KVK Dhule, mainly on the backend while also contributing to frontend integration.
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
 <br/>
+ 
+## EDUCATION.LOG
+ 
+```console
+$ cat education.log
+ 
+[IN PROGRESS]  B.Tech Computer Engineering
+               SVKM NMIMS Global University, Dhule
+ 
+[COMPLETED]    Diploma in Computer Engineering
+               SSVPS Polytechnic, Dhule
+               Percentage : 93.47%
+               Result     : First Class with Distinction
+```
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## PROJECTS.EXE
+ 
+```console
+$ ls -la projects/
+drwxr-xr-x  01-krishivishwa-biotech/
+drwxr-xr-x  02-extension-activity-monitoring/
+```
+ 
+### `01/` Krishivishwa Biotech: Agri-Tech Portal
+ 
+**Role:** Backend Developer / Team Leader<br>
+**Stack:** `MongoDB` `Express.js` `React.js` `Node.js` `JWT` `Multer`<br>
+**Recognition:** Project Excellence Award<br>
+**Live:** [krishivishwabiotech.com](https://krishivishwabiotech.com/)
+ 
+A real-world agriculture-focused web application, built collaboratively with the MERN stack.
+ 
+- Backend development and REST API implementation
+- Authentication and authorization
+- Admin, product and order-related functionality
+- Frontend integration
+ 
+---
+ 
+### `02/` Extension Activity Monitoring System: KVK Dhule
+ 
+**Role:** Team Leader / Backend Developer<br>
+**Stack:** `MongoDB` `Express.js` `React.js` `Node.js`
+ 
+A government-sponsored academic capstone for managing and monitoring agricultural extension activities.
+ 
+- Backend development with the MERN stack
+- Frontend integration
+- Team coordination
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## TECH STACK
+ 
+```console
+$ neofetch --skills
+```
+ 
+**`primary-stack/`**<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=39ff88)
+![Express.js](https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=39ff88)
+![React.js](https://img.shields.io/badge/React.js-0d1117?style=flat-square&logo=react&logoColor=39ff88)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=39ff88)
+ 
+**`languages/`**<br>
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=7aa2f7)
+![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=7aa2f7)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=7aa2f7)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=7aa2f7)
+![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=7aa2f7)
+ 
+**`frontend/`**<br>
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=bb9af7)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css&logoColor=bb9af7)
+![React.js](https://img.shields.io/badge/React.js-0d1117?style=flat-square&logo=react&logoColor=bb9af7)
+ 
+**`backend/`**<br>
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=9ece6a)
+![Express.js](https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=9ece6a)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0d1117?style=flat-square)
+![JWT Authentication](https://img.shields.io/badge/JWT_Authentication-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=9ece6a)
+![Role-based access control](https://img.shields.io/badge/Role--based_access_control-0d1117?style=flat-square)
+ 
+**`databases/`**<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=7aa2f7)
+![Firebase (project-based)](https://img.shields.io/badge/Firebase_%28project--based%29-0d1117?style=flat-square&logo=firebase&logoColor=7aa2f7)
+ 
+**`tools/`**<br>
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=bb9af7)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=bb9af7)
+![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=bb9af7)
+ 
+```console
+$ cat cs_fundamentals.txt
+Data Structures & Algorithms    Object-Oriented Programming
+DBMS                            Problem-solving
+```
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## EXPERIENCE.LOG
+ 
+```console
+$ cat experience.log
+ 
+[INDUSTRIAL TRAINING]  Sumago Infotech | 3 months
+  > Team of four
+  > Frontend and backend, primarily backend
+  > Coordinated team activities and implementation
+  > Worked on the Krishivishwa Agri-Tech Portal
+ 
+[COMMUNITY]
+  > ACES Volunteer
+  > Member, SVKM NMIMS ACM student community
+```
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## ACHIEVEMENTS.LOG
+ 
+```console
+$ cat achievements.log
+```
+ 
+**Academic and awards**
+ 
+```diff
++ [OK] Diploma in Computer Engineering: 93.47%, First Class with Distinction
++ [OK] Star Performer, Industrial Training
++ [OK] Project Excellence Award, Krishivishwa Agri-Tech Portal
+```
+ 
+**Certifications**
+ 
+```diff
++ [OK] NPTEL: The Joy of Computing Using Python
+```
+ 
+**Community and events**
+ 
+```diff
++ [OK] C-Quest 2025: Organizing Team Leader and First Prize
++ [OK] Stage Prize, AWS Student Community Day Dhule 2026
+```
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## CURRENT FOCUS
+ 
+```console
+$ cat current_focus.txt
+ 
+[ACTIVE]  Data Structures & Algorithms
+[ACTIVE]  Backend Development
+[ACTIVE]  MERN Stack Projects
+[ACTIVE]  Java and C++
+[ACTIVE]  GATE CSE 2028 Preparation
+[ACTIVE]  Git and Collaborative Development
+```
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## CONTACT
+ 
+```console
+$ connect --profile
+location : Dhule, Maharashtra, India
+```
+ 
+[![Email](https://img.shields.io/badge/Email-omhire11092007%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=39ff88)](mailto:omhire11092007@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Om_Hire-0d1117?style=flat-square&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/om-hire-658321373/)
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<br/>
+ 
+## GITHUB ACTIVITY
+ 
+```console
+$ git log --activity
+```
+ 
+<div align="center">
+ 
+<img src="profile/stats.svg" height="180" alt="GitHub statistics"/>
+<img src="profile/top-langs.svg" height="180" alt="Most-used languages"/>
+ 
+<img src="profile/streak.svg" width="80%" alt="Contribution streak"/>
+ 
+<img src="https://raw.githubusercontent.com/om112007/om112007/output/snake.svg" width="100%" alt="Snake eating the contribution graph"/>
+ 
+</div>
+ 
+<p align="right"><a href="#system-directory">↑ Back to Directory</a></p>
+ 
+<div align="center">
+<img src="assets/footer-terminal.svg" width="100%" alt="Session complete. Thank you for visiting."/>
+</div>
+ 
